@@ -10,6 +10,7 @@ Ce dépôt rassemble mes supports de cours en développement. Je les partage pou
 | [Langage_C](Langage_C) | Le langage C, en 10 parties et une annexe |
 | [Java](Java) | Maven, JDBC, JavaFX, génériques, collections, streams, tests et TDD |
 | [Genie_Logiciel](Genie_Logiciel) | Génie logiciel et qualité du code à l'ère de l'IA : le cours et les exercices corrigés |
+| [UML](UML) | Le cours sur les 14 diagrammes UML et l'exposé sur les 13 opérateurs d'interaction |
 | [Postgree_SQL](Postgree_SQL) | Le cours complet sur PostgreSQL |
 | [Le_Markdown_Partie1.pdf](Le_Markdown_Partie1.pdf) | Écrire un fichier `.md`, comme celui-ci |
 
