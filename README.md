@@ -8,11 +8,22 @@ Ce dépôt rassemble mes supports de cours en développement. Je les partage pou
 |---|---|
 | [Python](Python) | Python, de zéro au back-end (en cours : une partie s'ajoute au fur et à mesure) |
 | [Langage_C](Langage_C) | Le langage C, en 10 parties et une annexe |
-| [Java](Java) | Maven, JDBC, JavaFX, génériques, collections et streams |
+| [Java](Java) | Maven, JDBC, JavaFX, génériques, collections, streams, tests et TDD |
 | [Postgree_SQL](Postgree_SQL) | Le cours complet sur PostgreSQL |
 | [Le_Markdown_Partie1.pdf](Le_Markdown_Partie1.pdf) | Écrire un fichier `.md`, comme celui-ci |
 
 Les parties sont numérotées : suis-les dans l'ordre.
+
+### Dans quel ordre suivre les supports Java ?
+
+Apprends d'abord les bases de Java : variables, méthodes, classes, interfaces, exceptions. Ensuite :
+
+1. [Maven](Java/Maven_1)
+2. [JDBC](Java/JDBC_2)
+3. [Génériques, collections et lambdas](Java/Collections_Streams)
+4. [Tests et TDD](Java/Tests_TDD_4), avec tout le [code](Java/Tests_TDD_4/code)
+
+JavaFX et les streams peuvent attendre : le livre sur les tests n'en a pas besoin.
 
 ## Comment j'apprends à coder
 
