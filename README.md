@@ -6,7 +6,7 @@ Ce dépôt rassemble mes supports de cours en développement. Je les partage pou
 
 | Dossier | Contenu |
 |---|---|
-| [Python](Python) | Python, de zéro au back-end (en cours : une partie s'ajoute au fur et à mesure) |
+| [Python](Python) | Python, de zéro au back-end (cours complet en 12 parties) |
 | [Langage_C](Langage_C) | Le langage C, en 10 parties et une annexe |
 | [Java](Java) | Maven, JDBC, JavaFX, génériques, collections, streams, tests et TDD |
 | [Genie_Logiciel](Genie_Logiciel) | Génie logiciel et qualité du code à l'ère de l'IA : le cours et les exercices corrigés |
