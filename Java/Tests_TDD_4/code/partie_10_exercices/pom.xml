@@ -31,7 +31,6 @@
       <groupId>org.mockito</groupId><artifactId>mockito-junit-jupiter</artifactId>
       <version>5.24.0</version><scope>test</scope>
     </dependency>
-    <!-- Base en mémoire pour les tests d'intégration (chapitre 5) -->
   </dependencies>
 
   <build>
@@ -40,8 +39,6 @@
         <groupId>org.apache.maven.plugins</groupId><artifactId>maven-surefire-plugin</artifactId>
         <version>3.6.1</version>
       </plugin>
-
-      <!-- Couverture : rapport après "mvn test", seuil vérifié par "mvn verify" -->
     </plugins>
   </build>
 </project>
