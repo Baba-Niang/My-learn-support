@@ -8,7 +8,7 @@ Ce dépôt rassemble mes supports de cours en développement. Je les partage pou
 |---|---|
 | [Python](Python) | Python, de zéro au back-end (cours complet en 12 parties) |
 | [Langage_C](Langage_C) | Le langage C, en 10 parties et une annexe |
-| [Java](Java) | Maven, JDBC, JavaFX, génériques, collections, streams, tests et TDD |
+| [Java](Java) | Association, agrégation et composition, Maven, JDBC, JavaFX, génériques, collections, streams, tests et TDD |
 | [Genie_Logiciel](Genie_Logiciel) | Génie logiciel et qualité du code à l'ère de l'IA : le cours et les exercices corrigés |
 | [UML](UML) | Le cours sur les 14 diagrammes UML et l'exposé sur les 13 opérateurs d'interaction |
 | [Postgree_SQL](Postgree_SQL) | Le cours complet sur PostgreSQL |
@@ -20,10 +20,11 @@ Les parties sont numérotées : suis-les dans l'ordre.
 
 Apprends d'abord les bases de Java : variables, méthodes, classes, interfaces, exceptions. Ensuite :
 
-1. [Maven](Java/Maven_1)
-2. [JDBC](Java/JDBC_2)
-3. [Génériques, collections et lambdas](Java/Collections_Streams)
-4. [Tests et TDD](Java/Tests_TDD_4), avec tout le [code](Java/Tests_TDD_4/code)
+1. [Association, agrégation et composition](Java/Composition_Agregation) : un PDF par partie, ou le livre complet
+2. [Maven](Java/Maven_1)
+3. [JDBC](Java/JDBC_2)
+4. [Génériques, collections et lambdas](Java/Collections_Streams)
+5. [Tests et TDD](Java/Tests_TDD_4), avec tout le [code](Java/Tests_TDD_4/code)
 
 JavaFX et les streams peuvent attendre : le livre sur les tests n'en a pas besoin.
 
